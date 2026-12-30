@@ -1,0 +1,1 @@
+import{t as e}from"./_serviceId_-CRRosIsl.js";import{t}from"./jsx-runtime-BPobQzQg.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as component};
