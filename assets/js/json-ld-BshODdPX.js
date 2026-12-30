@@ -1,0 +1,1 @@
+import{c as e}from"./rolldown-runtime-DW5HCzyx.js";import{zs as t}from"./modal-BuwY7TZJ.js";import{t as n}from"./react-CqfD594O.js";var r=t(),i=e(n(),1);function a(e,t){return i.createElement(`script`,{key:t??`ld-${String(e[`@type`]??`schema`)}`,type:`application/ld+json`,dangerouslySetInnerHTML:{__html:(0,r.safeJsonLdStringify)(e)}})}export{a as n,r,r as t};
