@@ -1,0 +1,1 @@
+import{c as e}from"./rolldown-runtime-DW5HCzyx.js";import{t}from"./react-CqfD594O.js";import{S as n,i as r,x as i}from"./accelerated-values-C-RDC6gs.js";var a=e(t(),1);function o(e){let t=n(()=>r(e)),{isStatic:o}=(0,a.useContext)(i);if(o){let[,n]=(0,a.useState)(e);(0,a.useEffect)(()=>t.on(`change`,n),[])}return t}export{o as t};
