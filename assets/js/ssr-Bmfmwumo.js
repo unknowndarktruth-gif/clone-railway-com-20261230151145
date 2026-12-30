@@ -1,0 +1,1 @@
+import{Uo as e,Wo as t,fs as n,ms as r}from"./modal-BuwY7TZJ.js";var i=i=>{let a=new t(r,{fetch:n});return e(a)};export{i as t};
